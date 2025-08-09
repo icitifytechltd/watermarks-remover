@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #1f4037, #99f2c8);
+    color: white;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.container {
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 12px;
+    max-width: 600px;
+    margin: 40px auto;
+}
+
+input[type="file"] {
+    margin: 15px 0;
+    padding: 10px;
+    background: white;
+    color: black;
+    border-radius: 6px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #28a745;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #218838;
+}
+
+.mode-select {
+    margin: 10px 0;
+}
+
+canvas {
+    border: 2px dashed white;
+    margin-top: 10px;
+    max-width: 100%;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.3);
+    font-size: 14px;
+}
